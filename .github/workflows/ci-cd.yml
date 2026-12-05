@@ -8,21 +8,21 @@ on:
   pull_request: null
 jobs:
   lint-commit-messages:
-    uses: vidavidorra/.github/.github/workflows/lint-commit-messages.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/lint-commit-messages.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   lint:
-    uses: vidavidorra/.github/.github/workflows/node-lint.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/node-lint.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   build:
-    uses: vidavidorra/.github/.github/workflows/node-build.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/node-build.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   test:
-    uses: vidavidorra/.github/.github/workflows/node-test.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/node-test.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
   code-coverage:
-    uses: vidavidorra/.github/.github/workflows/node-test-coverage.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/node-test-coverage.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
     needs:
       - lint
       - build
       - test
   release:
-    uses: vidavidorra/.github/.github/workflows/release.yml@2640cb66d6859e32d04abc8da5c31325e7c0ede4 # v9.0.0
+    uses: vidavidorra/.github/.github/workflows/release.yml@e40d649652aa032f16c8807dc595e7ea25b7bc86 # v9.0.1
     needs:
       - lint-commit-messages
       - lint
